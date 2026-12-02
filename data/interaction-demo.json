@@ -1,0 +1,367 @@
+{
+  "dataset": "MedyQuery Synthetic Interaction Scenarios",
+  "version": "1.0.0-demo",
+  "records": [
+    {
+      "id": "SIM-INT-001",
+      "ingredients": [
+        "Metformin",
+        "Glimepiride"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 01",
+      "detail": "Synthetic demonstration alert for Metformin + Glimepiride. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-002",
+      "ingredients": [
+        "Warfarin",
+        "Aspirin"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 02",
+      "detail": "Synthetic demonstration alert for Warfarin + Aspirin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-003",
+      "ingredients": [
+        "Aspirin",
+        "Clopidogrel"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 03",
+      "detail": "Synthetic demonstration alert for Aspirin + Clopidogrel. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-004",
+      "ingredients": [
+        "Ibuprofen",
+        "Warfarin"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 04",
+      "detail": "Synthetic demonstration alert for Ibuprofen + Warfarin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-005",
+      "ingredients": [
+        "Ibuprofen",
+        "Naproxen"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 05",
+      "detail": "Synthetic demonstration alert for Ibuprofen + Naproxen. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-006",
+      "ingredients": [
+        "Losartan",
+        "Spironolactone"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 06",
+      "detail": "Synthetic demonstration alert for Losartan + Spironolactone. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-007",
+      "ingredients": [
+        "Telmisartan",
+        "Potassium chloride"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 07",
+      "detail": "Synthetic demonstration alert for Telmisartan + Potassium chloride. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-008",
+      "ingredients": [
+        "Digoxin",
+        "Furosemide"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 08",
+      "detail": "Synthetic demonstration alert for Digoxin + Furosemide. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-009",
+      "ingredients": [
+        "Levothyroxine",
+        "Calcium carbonate"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 09",
+      "detail": "Synthetic demonstration alert for Levothyroxine + Calcium carbonate. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-010",
+      "ingredients": [
+        "Ciprofloxacin",
+        "Calcium carbonate"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 10",
+      "detail": "Synthetic demonstration alert for Ciprofloxacin + Calcium carbonate. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-011",
+      "ingredients": [
+        "Doxycycline",
+        "Iron (ferrous sulfate)"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 11",
+      "detail": "Synthetic demonstration alert for Doxycycline + Iron (ferrous sulfate). This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-012",
+      "ingredients": [
+        "Methotrexate",
+        "Amoxicillin"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 12",
+      "detail": "Synthetic demonstration alert for Methotrexate + Amoxicillin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-013",
+      "ingredients": [
+        "Clarithromycin",
+        "Atorvastatin"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 13",
+      "detail": "Synthetic demonstration alert for Clarithromycin + Atorvastatin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-014",
+      "ingredients": [
+        "Apixaban",
+        "Fluconazole"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 14",
+      "detail": "Synthetic demonstration alert for Apixaban + Fluconazole. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-015",
+      "ingredients": [
+        "Tramadol",
+        "Sertraline"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 15",
+      "detail": "Synthetic demonstration alert for Tramadol + Sertraline. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-016",
+      "ingredients": [
+        "Clonazepam",
+        "Tramadol"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 16",
+      "detail": "Synthetic demonstration alert for Clonazepam + Tramadol. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-017",
+      "ingredients": [
+        "Insulin glargine",
+        "Glimepiride"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 17",
+      "detail": "Synthetic demonstration alert for Insulin glargine + Glimepiride. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-018",
+      "ingredients": [
+        "Furosemide",
+        "Potassium chloride"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 18",
+      "detail": "Synthetic demonstration alert for Furosemide + Potassium chloride. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-019",
+      "ingredients": [
+        "Amiodarone",
+        "Warfarin"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 19",
+      "detail": "Synthetic demonstration alert for Amiodarone + Warfarin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-020",
+      "ingredients": [
+        "Carbamazepine",
+        "Clarithromycin"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 20",
+      "detail": "Synthetic demonstration alert for Carbamazepine + Clarithromycin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-021",
+      "ingredients": [
+        "Prednisolone",
+        "Ibuprofen"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 21",
+      "detail": "Synthetic demonstration alert for Prednisolone + Ibuprofen. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-022",
+      "ingredients": [
+        "Tacrolimus",
+        "Fluconazole"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 22",
+      "detail": "Synthetic demonstration alert for Tacrolimus + Fluconazole. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-023",
+      "ingredients": [
+        "Ondansetron",
+        "Azithromycin"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 23",
+      "detail": "Synthetic demonstration alert for Ondansetron + Azithromycin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-024",
+      "ingredients": [
+        "Metformin",
+        "Empagliflozin"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 24",
+      "detail": "Synthetic demonstration alert for Metformin + Empagliflozin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-025",
+      "ingredients": [
+        "Amlodipine",
+        "Simvastatin"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 25",
+      "detail": "Synthetic demonstration alert for Amlodipine + Simvastatin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-026",
+      "ingredients": [
+        "Rifampicin",
+        "Warfarin"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 26",
+      "detail": "Synthetic demonstration alert for Rifampicin + Warfarin. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-027",
+      "ingredients": [
+        "Clopidogrel",
+        "Omeprazole"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 27",
+      "detail": "Synthetic demonstration alert for Clopidogrel + Omeprazole. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-028",
+      "ingredients": [
+        "Sertraline",
+        "Amitriptyline"
+      ],
+      "severity": "needs-verification",
+      "title": "Simulated interaction scenario 28",
+      "detail": "Synthetic demonstration alert for Sertraline + Amitriptyline. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-029",
+      "ingredients": [
+        "Spironolactone",
+        "Losartan"
+      ],
+      "severity": "high-priority-demo",
+      "title": "Simulated interaction scenario 29",
+      "detail": "Synthetic demonstration alert for Spironolactone + Losartan. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    },
+    {
+      "id": "SIM-INT-030",
+      "ingredients": [
+        "Aspirin",
+        "Ibuprofen"
+      ],
+      "severity": "review",
+      "title": "Simulated interaction scenario 30",
+      "detail": "Synthetic demonstration alert for Aspirin + Ibuprofen. This pairing and its alert are fabricated for UI testing and do not claim a real clinical interaction.",
+      "evidenceLabel": "Synthetic demo record — not clinical evidence",
+      "simulation": true
+    }
+  ],
+  "warning": "All interaction pairs and alert details in this file are fabricated for software demonstration. They are not clinical facts and must not be used for care."
+}
